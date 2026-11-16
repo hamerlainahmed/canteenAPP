@@ -1,189 +1,190 @@
 {
-  "version": "1.5.0",
-  "release_date": "2026-10-17 20:38:41",
+  "version": "1.6.0",
+  "release_date": "2026-11-16 18:19:28",
   "release_notes": [
-    "إصلاح مطابقة قاعدة البيانات مع السيرفر: حذف التلاميذ المحذوفين من السيرفر تلقائياً عند المزامنة لضمان دقة الإحصائيات.",
-    "مزامنة أعداد التلاميذ تلقائياً في صفحة الإحصائيات لضمان تطابق أعداد المسجلين والغيابات مع السيرفر دائماً.",
-    "فحص تلقائي لكشف أرقام التعريف المكررة في ملفات Excel عند الاستيراد وتنبيه المستخدم لتجنب تداخل السجلات."
+    "إضافة خاصية التحديد المتعدد (Multiselection with Checkbox) في قائمة التلاميذ لتحديد عدة تلاميذ بسهولة.",
+    "إمكانية طباعة بطاقات المطعم للتلاميذ المحددين دفعة واحدة وتجنب الطباعة الفردية بعد إضافة أو تصفية مجموعة تلاميذ.",
+    "تطوير البحث المرن والشامل ليشمل الاسم، اللقب، أو رقم التعريف عبر قاعدة البيانات مباشرة بنظام LIKE %query%.",
+    "إضافة إمكانية حذف التلميذ نهائياً من قاعدة البيانات المحلية ومن السيرفر (السحابة) فردياً أو للتلاميذ المحددين دفعة واحدة."
   ],
   "total_files": 1153,
-  "total_size": 277956218,
+  "total_size": 277973632,
   "files": {
     "81d243bd2c585b0f4821__mypyc.cp38-win_amd64.pyd": {
       "hash": "7384dbebf0bcbecae768fa92d800b644604c3b593945e0e4ea12fe4736427b78",
       "size": 199680
     },
     "api-ms-win-core-console-l1-1-0.dll": {
-      "hash": "a742b375fc6cb32e17c66f7e677cef59399216ac21c1384de6ec892c2b099a4d",
-      "size": 22008
+      "hash": "5c704fac604f66765b60b5e4263bdbe9121959072641c6f92ff26709f34f7ea2",
+      "size": 22328
     },
     "api-ms-win-core-datetime-l1-1-0.dll": {
-      "hash": "4e8c54b23d5c0d5b388d7c0182da2e3afc9819073640e83b753f517d5cf77aeb",
-      "size": 22016
+      "hash": "0f628d8f3d018596bf6536acc2e6ddb0e9132089e8728a19b62f50b999306e8a",
+      "size": 22368
     },
     "api-ms-win-core-debug-l1-1-0.dll": {
-      "hash": "29354cbe6e808ae1b1c187aafe5f2a66d8cb5b4ed7ef3f830884c7c02171305f",
-      "size": 22024
+      "hash": "16954b7f2e08088054871205ab83cbf944c447ddc8fcb056d6a5340fe623b1e5",
+      "size": 22328
     },
     "api-ms-win-core-errorhandling-l1-1-0.dll": {
-      "hash": "cfce9bfbe11b534e1fc28d59efed233b7490f081380a016b45b2357b4be1f173",
-      "size": 21968
+      "hash": "626db511dc364237deca176204dde2cd11d67ee098bd592ea654a78f7bab38ac",
+      "size": 22328
     },
     "api-ms-win-core-fibers-l1-1-0.dll": {
-      "hash": "7d02b9f60a652ee3496d809fb42a5779d6523aa9e574a853d9d71ca13aa0344d",
-      "size": 22024
+      "hash": "1564e28f5567be33ae3e7fd3b13b2a0772f6e16f0140e3e9d31e3cdfec97004a",
+      "size": 22328
     },
     "api-ms-win-core-file-l1-1-0.dll": {
-      "hash": "2ff6914e5887b3fa53cb418b5602c84b79f189e441e1e66bf42c759688d8c885",
-      "size": 26120
+      "hash": "7508cb7bb808382593b5235f89c557347607ccd41340a5bd3320ecdb19c00b7b",
+      "size": 26424
     },
     "api-ms-win-core-file-l1-2-0.dll": {
-      "hash": "98b4b6a29374e68a383bd6e4b58cd76223335d38d2586c5a494466444811b75c",
-      "size": 22016
+      "hash": "724ecdcaf0dfc977bb1d6afce548c42de267e4a41e8d5359278f8bee574ef4db",
+      "size": 22328
     },
     "api-ms-win-core-file-l2-1-0.dll": {
-      "hash": "637e9a34044c366b9b004e62ee15aa4875e344a5a6b7634c803a40d95883d7cc",
-      "size": 22016
+      "hash": "caa6bb2f565001808c0b65e5f6beb271672e9901d0d4104e2fe2804529aafca9",
+      "size": 22328
     },
     "api-ms-win-core-handle-l1-1-0.dll": {
-      "hash": "049a1b6b3fd664e5ab2bb27fc3614d8f8091a0dabd4aebc92a0804bf62a55c38",
-      "size": 21968
+      "hash": "fe270bab7064be9e3e244651031b4cabc28baf07aa95f476bae94c71e326ea38",
+      "size": 22328
     },
     "api-ms-win-core-heap-l1-1-0.dll": {
-      "hash": "0d5db713081a8c823506739716ff483f6b68e203128b54ea3b807f9aa6fa7f49",
-      "size": 22024
+      "hash": "e8c15b84030c3015b0bda720188c43ad739ff1312c75ec6164c85da051b357d4",
+      "size": 22328
     },
     "api-ms-win-core-interlocked-l1-1-0.dll": {
-      "hash": "73170ecc212462678605e0025d87dfad646e53edbf7c015857cfdd47dfa1138f",
-      "size": 22024
+      "hash": "21da818ce81c0e2a989ca717b7ede6da8c52667ab1ebc0df0d5d730aca939b2f",
+      "size": 22328
     },
     "api-ms-win-core-libraryloader-l1-1-0.dll": {
-      "hash": "f6445229c496e05b84092b4ae5ad765233471acdcd12460b492d499001d623bf",
-      "size": 21984
+      "hash": "327c465cd3f39e597a24f7ba0deafacb7b66ecfefeaea4123876a63382f0336d",
+      "size": 22328
     },
     "api-ms-win-core-localization-l1-2-0.dll": {
-      "hash": "6ce59c2de64b6195695e8754636cbe283a7af3ddb78acf32c3879d7d09aba4b1",
-      "size": 21984
+      "hash": "01ec20d292ec1f403d580832be0c9525f0b04e3be6c7238224c98bf295e03120",
+      "size": 22328
     },
     "api-ms-win-core-memory-l1-1-0.dll": {
-      "hash": "0b1793130550ea2e80c52cd5c28442f29364cddb063833d67b3c6d5995fd89dd",
-      "size": 22008
+      "hash": "6c28669c3b2926be2fa3fb9d3098aaf9721b3d32e3a442dcba104f6b1c7a1e91",
+      "size": 22328
     },
     "api-ms-win-core-namedpipe-l1-1-0.dll": {
-      "hash": "218d0b5a06fb1c07249bb7388b8ff9c5d7622206c562ffc9fee21a372d1371af",
-      "size": 21984
+      "hash": "888d100375a04047e1dabb153f7c49797b427b034fbafe43ef34acbcdfe1ee9d",
+      "size": 22368
     },
     "api-ms-win-core-processenvironment-l1-1-0.dll": {
-      "hash": "11dc3f718b8cd959c30d7c69af2880f728ab5640c678af7290acd554911bc9b0",
-      "size": 22016
+      "hash": "3dc01a67926f64032d74ac51d2eb1243bd061580a5fa809498e99784b020b9a1",
+      "size": 22368
     },
     "api-ms-win-core-processthreads-l1-1-0.dll": {
-      "hash": "49172aa2c8734ef8159bc6dd58a9ddf9d391f3a109254a96f48fc0d9f9eec89a",
-      "size": 21968
+      "hash": "6b6a87468a2e4bcc4aaca058524c1bc0ab6f93a7af7e4e081b7b2ce0d652d808",
+      "size": 22328
     },
     "api-ms-win-core-processthreads-l1-1-1.dll": {
-      "hash": "f5c82a141bdc7929bb3d6d4196c0e8501f4a894fd65a435f8134c073134461ac",
-      "size": 22024
+      "hash": "dab80e29f4baa46fbb92f426f6bf30025e301ec679e94440e1a90853f96762b3",
+      "size": 22328
     },
     "api-ms-win-core-profile-l1-1-0.dll": {
-      "hash": "d71ca70fcf6871ef83f8b45218edc50a2a1ee9d568b77bb69bd56fcf3ebda97b",
-      "size": 22024
+      "hash": "e0231afc888c28d40db95d7e4ed19aff82b27a287537409574c4b66b4c356d5f",
+      "size": 22328
     },
     "api-ms-win-core-rtlsupport-l1-1-0.dll": {
-      "hash": "e400bf8019dc0caf98865aea07429f8581ac5b004b9759a1c62f2d7bccbcb3a4",
-      "size": 22024
+      "hash": "553ff6c6c169c219d6ce40de19f24e5ece58af14c1349118aa2802493dcac439",
+      "size": 22328
     },
     "api-ms-win-core-string-l1-1-0.dll": {
-      "hash": "3e35afeb848c4777e3db2b3b38b2cd8fe768feac82b18c69308fe07d65b1a602",
-      "size": 22024
+      "hash": "e80c8017c8f49d0b2dc69bf26045ae58f5824954f5bb95107821c23d5234efaf",
+      "size": 22368
     },
     "api-ms-win-core-synch-l1-1-0.dll": {
-      "hash": "f09a3b2d04c4ae6c1217ed073421c912eb7e0fb006441291948470e6329a4fd2",
-      "size": 22024
+      "hash": "d93da708ba8d4a92c65414f678506a2a8decfa5a4457df5e7c9632cf321f08a2",
+      "size": 22368
     },
     "api-ms-win-core-synch-l1-2-0.dll": {
-      "hash": "5cf8cf2b29a0fb4f3df647ccb1efcae0390e0d57bedfc37200c1577810c3716c",
-      "size": 22008
+      "hash": "7f115761648d59bac93fd380a2bea281c0310b06b83c0471ea0cde8e08f23616",
+      "size": 22368
     },
     "api-ms-win-core-sysinfo-l1-1-0.dll": {
-      "hash": "b3b356cdca34cb5023cd8f49025e23128f1e86dd0d4865d62bc42f775f1acca8",
-      "size": 22024
+      "hash": "787ec85cc75de60a6bb728a367ce7fd7038a16fadc86a22517787acccfc995f9",
+      "size": 22368
     },
     "api-ms-win-core-timezone-l1-1-0.dll": {
-      "hash": "a202f21169cc103c019019d3cbc05c3549a8dbac6eed0ecb4e5281e36f028a26",
-      "size": 22024
+      "hash": "3a104322c181b98c63cf52bad58a89fcf4b278f9d77ca80445df818dea0555b3",
+      "size": 22368
     },
     "api-ms-win-core-util-l1-1-0.dll": {
-      "hash": "01cbe35a9513dd5c499179a31dbae86a4f37a510bba7a7cc484f23559b252067",
-      "size": 22024
+      "hash": "2b9b848c3daa01d8752be666d450980941e2daa36b2f358d350c9c9758400cfa",
+      "size": 22368
     },
     "api-ms-win-crt-conio-l1-1-0.dll": {
-      "hash": "ea8ad551e8944389ce502cb8d5f979d243af7784ce7382fa18a04a9de2f7b2d1",
-      "size": 22008
+      "hash": "9c988af2a7c20c85524f4a7c5fb97a0b3a206c8331e119049ffa0eee548ef94c",
+      "size": 22328
     },
     "api-ms-win-crt-convert-l1-1-0.dll": {
-      "hash": "eb41bf23e10405efcad8bb3eb8972f431394113324717386362ac6406a5c6d75",
-      "size": 26120
+      "hash": "d0a22d9aa3f3a79f10a88e6da8b2ac971dce5b9e8c41277ceb7b387c40675ba8",
+      "size": 26464
     },
     "api-ms-win-crt-environment-l1-1-0.dll": {
-      "hash": "294bca6dcb6455e9027b527aae42ed5aa04d5ae769cb897cb36a150b40a6fa26",
-      "size": 22024
+      "hash": "0cd5a88a5a4a9083668400fe68ab60e2358499bc78f358f9f7ea141cf97769f9",
+      "size": 22328
     },
     "api-ms-win-crt-filesystem-l1-1-0.dll": {
-      "hash": "a60dbd92bc1e1e06035d6aeef821d71dd06de7e15b5536110048233dd523a9a2",
-      "size": 21984
+      "hash": "e449c9ed9499931610f5e98847d907c89294a123c2d3520e502ad17a549e0c3b",
+      "size": 22328
     },
     "api-ms-win-crt-heap-l1-1-0.dll": {
-      "hash": "20ce58e1990ac2f726466e234e6a6ef4dfae97f8cb1571a0a4b1bd74df87dfdd",
-      "size": 22024
+      "hash": "bc2ab1b3caeb5cbec3d51d21cd52c178b2f4f170143faae63e17e327a195bbb0",
+      "size": 22368
     },
     "api-ms-win-crt-locale-l1-1-0.dll": {
-      "hash": "fe617cc8748560a1e12e58559fdf192c5888babff4ae62e386617293d5fc20b0",
-      "size": 22024
+      "hash": "6d8302a3fc68d4b6c32c321f99fccab5f95d9d22b596784ec8744c9a39d60b00",
+      "size": 22368
     },
     "api-ms-win-crt-math-l1-1-0.dll": {
-      "hash": "655965eca578ae6b0afedd0ce2a424a3f6e9b3e624dd0d55ce67bc7df75b3b6b",
-      "size": 30160
+      "hash": "37df585980d061017c3950362b401c1fec258259158fa0fabe41f0880aaf3652",
+      "size": 30520
     },
     "api-ms-win-crt-multibyte-l1-1-0.dll": {
-      "hash": "ba576980f8a3a8fd4c81c5f845fff71d61c1d1ef23f6a2a30e049b76e15a710e",
-      "size": 30216
+      "hash": "9ff43abd4ebb5b9af70c0b721ac491e7022e6efe618f0c76866d51481eb86a97",
+      "size": 30560
     },
     "api-ms-win-crt-private-l1-1-0.dll": {
-      "hash": "d9acda540d678213d5d1756a8717a78b2ac905f61127a815796f44dde0908f92",
-      "size": 75264
+      "hash": "c2e9bc4079e23a53d7d0cb66845a9d41435227ff596449b2d77997f74fbe0f47",
+      "size": 75616
     },
     "api-ms-win-crt-process-l1-1-0.dll": {
-      "hash": "2292e2b873f90645e2d6e94e83c748f301773a2c12c3824e80581aefd869cc9c",
-      "size": 21968
+      "hash": "73f12983c532b934160bbc1de2bec0cb6152889c5a120804234e9e5e941b6e9b",
+      "size": 22368
     },
     "api-ms-win-crt-runtime-l1-1-0.dll": {
-      "hash": "84ce7e29868776de9939938d5c3091736669ebad4f063f5e83df0299b474e5ed",
-      "size": 26120
+      "hash": "60ef9bfd61f2a3da5982a923702441a650112a594bb39231d8009b120941d919",
+      "size": 26424
     },
     "api-ms-win-crt-stdio-l1-1-0.dll": {
-      "hash": "acd08d06dfc981071142a851913e55aa253926c12b5b9d73649b832a4bfd0dd9",
-      "size": 26120
+      "hash": "e93bf50602bf9cb4ddcc62c71ef103455a50e99ae78f794fcdcbf52a08e9c0a7",
+      "size": 26424
     },
     "api-ms-win-crt-string-l1-1-0.dll": {
-      "hash": "db897e58b7d327a059db263af2f1be1eff58176e3bcdb82aa801e2d69fd2293c",
-      "size": 26080
+      "hash": "ef9f82d0916b537099801b6b0c5d75d2f2a252e6dcf99648a27ece13255c5f94",
+      "size": 26424
     },
     "api-ms-win-crt-time-l1-1-0.dll": {
-      "hash": "44705d9b3271d9db307f92c7c2764a98db5819e670897dbfc95beb386a1840bb",
-      "size": 22024
+      "hash": "584f8849f8c8e395523c595d41ab6c0ad8453478b91a081aeba6a40f7c19c6f9",
+      "size": 22328
     },
     "api-ms-win-crt-utility-l1-1-0.dll": {
-      "hash": "fe4c586d1fc06d9012b2fc9c34aa72b219a939dbb2d9f034763465a7de24fff2",
-      "size": 22024
+      "hash": "e5ca7c4f0b6020298f21bb36bb400da1b6906a8b2ee5ac26b7cb8355fce82447",
+      "size": 22328
     },
     "base_library.zip": {
       "hash": "4fcfc2edcde1fd031db87a07459d8fc0f02a5c413024268a0968f71b4b280ee6",
       "size": 1033057
     },
     "CanteenDesktop.exe": {
-      "hash": "23f29095d0b89b3efc4c15663a8093d12614636f4be3c6a11013050e273b07db",
-      "size": 13739111
+      "hash": "f043645748a2b6b6e43a4f2625fdcc3f77924a62dce89c2af03a70b856c78ca2",
+      "size": 13742533
     },
     "libcrypto-1_1-x64.dll": {
       "hash": "b9a553ea944e2a8f2bb9f5e4d5fe2771b433e65408f0bb7ce55d8abef94e23e2",
@@ -222,8 +223,8 @@
       "size": 1662464
     },
     "ucrtbase.dll": {
-      "hash": "048d4c5a51e45777ba15facdaddbf7702594a2268e8de1768ab0f5f4e4d7e733",
-      "size": 1123808
+      "hash": "f21e54eb14269f0dea8ba81e04c14dc2853dba07a1330b31ad6e8d99a7c8cfe3",
+      "size": 1124152
     },
     "unicodedata.pyd": {
       "hash": "ac72f2a227c54f4913f87533134935e3036c50b35b12d6d0a23e5c94fb7a0971",
